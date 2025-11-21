@@ -1,0 +1,164 @@
+/* Reset + základ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: linear-gradient(to bottom right, #a96e16, #ff3a3a); /* Orange gradient */
+  color: #222;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #1a4d1a;
+}
+
+/* Navigace */
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  color: #1a4d1a;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+  color: #145214;
+}
+
+/* Texty v main */
+main p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* GIF sekce */
+.gif-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.gif-section img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Tabulka */
+.tabulka {
+  margin-top: 40px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #e0f2e9;
+}
+
+/* Formulář (pokud bude) */
+.formular {
+  margin-top: 60px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea, select {
+  padding: 10px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+button {
+  padding: 10px;
+  font-size: 1rem;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #1b5e20;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #888;
+}
+/* Styl pro sekci videa */
+.video-section {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #f0f0f5;  /* jemné šedé pozadí */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.video-section h2 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.video-section iframe {
+  width: 100%;
+  height: 315px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.video-section iframe:hover {
+  transform: scale(1.05);
+}
